@@ -10,7 +10,7 @@
 
 Name:		%{?scl_prefix}nodejs-fs-write-stream-atomic
 Version:    1.0.8
-Release:    1%{?dist}
+Release:    2%{?dist}
 Summary:	Like `fs.createWriteStream(...)`, but atomic
 Url:		https://github.com/npm/fs-write-stream-atomic
 Source0:	https://registry.npmjs.org/%{npm_name}/-/%{npm_name}-%{version}.tgz
@@ -60,6 +60,9 @@ standard && tap --coverage test/*.js
 %doc LICENSE
 
 %changelog
+* Mon May 28 2018 Zuzana Svetlikova <zsvetlik@redhat.com> - 1.0.8-2
+- Resolves: RHBZ#1543198, rebuild for multiarch
+
 * Wed Sep 07 2016 Zuzana Svetlikova <zsvetlik@redhat.com> - 1.0.8-1
 - Updated with script
 
